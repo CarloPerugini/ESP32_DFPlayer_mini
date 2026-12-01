@@ -1,0 +1,5 @@
+~# KiCad local project settings
+~*.bak
+~*.bck
+~autosave/
+~fp-info-cache

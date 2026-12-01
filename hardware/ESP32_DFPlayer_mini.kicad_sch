@@ -1,0 +1,59 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (uuid c4ef62ad-b4fc-44cb-a823-34c0f25e92eb)
+  (paper "A4")
+  (title_block
+    (title "ESP32 + DFPlayer Mini MP3 Player")
+    (date "2026-12-01")
+    (rev "1")
+    (comment 1 "38-pin ESP32-WROOM DevKit")
+    (comment 2 "10 direct-select buttons")
+  )
+
+  (text "DESIGN NOTES"
+    (at 25 30 0)
+    (effects (font (size 3 3) (thickness 0.6)))
+    (uuid 10000000-0000-0000-0000-000000000001)
+  )
+  (text "ESP32 GPIO4 = Button 1 / Track 1"
+    (at 25 38 0)
+    (effects (font (size 1.8 1.8)))
+    (uuid 10000000-0000-0000-0000-000000000002)
+  )
+  (text "GPIO5 = 2, GPIO13 = 3, GPIO14 = 4, GPIO18 = 5"
+    (at 25 44 0)
+    (effects (font (size 1.8 1.8)))
+    (uuid 10000000-0000-0000-0000-000000000003)
+  )
+  (text "GPIO19 = 6, GPIO21 = 7, GPIO22 = 8, GPIO23 = 9, GPIO27 = 10"
+    (at 25 50 0)
+    (effects (font (size 1.8 1.8)))
+    (uuid 10000000-0000-0000-0000-000000000004)
+  )
+  (text "DFPlayer TX -> ESP32 GPIO16; ESP32 GPIO17 -> 1k resistor -> DFPlayer RX"
+    (at 25 58 0)
+    (effects (font (size 1.8 1.8)))
+    (uuid 10000000-0000-0000-0000-000000000005)
+  )
+  (text "Status LEDs: GPIO25 (power), GPIO26 (activity)"
+    (at 25 64 0)
+    (effects (font (size 1.8 1.8)))
+    (uuid 10000000-0000-0000-0000-000000000006)
+  )
+  (text "Power: 5V only. Use an external/USB selector or ideal-diode power mux."
+    (at 25 72 0)
+    (effects (font (size 1.8 1.8)))
+    (uuid 10000000-0000-0000-0000-000000000007)
+  )
+  (text "DFPlayer: 100uF + 100nF decoupling. Speaker: 8 ohm on SPK1/SPK2."
+    (at 25 78 0)
+    (effects (font (size 1.8 1.8)))
+    (uuid 10000000-0000-0000-0000-000000000008)
+  )
+  (text "Each button connects its GPIO to GND and uses INPUT_PULLUP."
+    (at 25 84 0)
+    (effects (font (size 1.8 1.8)))
+    (uuid 10000000-0000-0000-0000-000000000009)
+  )
+)
